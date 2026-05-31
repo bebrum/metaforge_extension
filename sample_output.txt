@@ -1,0 +1,44 @@
+Пример результата работы с sample-базой MetaForge Price Tracker
+========================================================================
+
+1) Размер sample-базы
+   items: 332
+   prices: 373
+   price_anomalies: 52
+   reputation_issues: 1000
+   scrape_stats: 100
+
+2) Последние запуски сборщика
+   created_at           listings  items  prices  anomalies  duration_sec
+   2026-01-24 14:00:50     2228    182     182          0         49.4
+   2026-01-24 13:59:12     2228    182     182          0         99.4
+   2026-01-17 20:20:33     2056    179     179          0        131.1
+   2026-01-16 21:01:31     2064    189     189          0         90.3
+   2026-01-16 20:01:11     2069    184     184          0         70.2
+
+3) Топ товаров с минимальной актуальной ценой
+   name                                      rarity      type          min  avg    median listings
+   Battery                                  Uncommon   Topside Mate    5    7.5    10.0        2
+   Energy Clip                              Rare       Ammunition      5   12.5    20.0        2
+   Magnet                                   Uncommon   Topside Mate    5    5.0     5.0        2
+   Mechanical Components                    Uncommon   Refined Mate    5    5.0     5.0        2
+   Oil                                      Uncommon   Topside Mate    6    6.5     7.0        2
+   Advanced ARC Powercell                   Rare       Topside Mate   10   15.0    20.0        2
+   Apricot                                  Common     Nature         10   15.0    15.0        3
+   Deadline Blueprint                       Legendary  Blueprint      10  102.4   100.0       59
+   Defibrillator Blueprint                  Legendary  Blueprint      10   61.4    50.0       36
+   Duct Tape                                Uncommon   Topside Mate   10   10.0    10.0        1
+
+4) Частые причины отбраковки по репутации
+   Слишком мало отзывов: 8 < 10: 130 объявлений, avg_ratings=8.0, avg_positive=97.3%
+   Слишком мало отзывов: 3 < 10: 117 объявлений, avg_ratings=3.0, avg_positive=99.4%
+   Слишком мало отзывов: 4 < 10: 111 объявлений, avg_ratings=4.0, avg_positive=96.4%
+   Слишком мало отзывов: 6 < 10: 107 объявлений, avg_ratings=6.0, avg_positive=99.4%
+   Слишком мало отзывов: 9 < 10: 85 объявлений, avg_ratings=9.0, avg_positive=99.7%
+
+5) Ценовые аномалии
+   Ion Sputter: 5 при медиане 100 (порог 10) — Цена ниже 10% от медианной
+   Tempest I Blueprint: 2500 при медиане 1000000 (порог 100000) — Цена ниже 10% от медианной
+   Tempest I Blueprint: 2500 при медиане 1000000 (порог 100000) — Цена ниже 10% от медианной
+   Tempest I Blueprint: 2500 при медиане 1000000 (порог 100000) — Цена ниже 10% от медианной
+   Tempest I Blueprint: 2500 при медиане 1000000 (порог 100000) — Цена ниже 10% от медианной

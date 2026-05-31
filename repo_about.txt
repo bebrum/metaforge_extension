@@ -1,0 +1,1 @@
+Node.js + SQLite pet project for collecting MetaForge marketplace prices: API scraping, price/reputation filtering, anomaly detection, historical storage and simple analytics endpoints.
